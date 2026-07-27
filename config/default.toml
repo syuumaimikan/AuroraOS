@@ -1,0 +1,12 @@
+name="AuroraOS"
+
+version="0.1.0"
+
+
+threads=8
+
+
+database="aurora.db"
+
+
+log_level="debug"
