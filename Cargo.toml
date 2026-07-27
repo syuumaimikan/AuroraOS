@@ -1,50 +1,80 @@
 [workspace]
 
-resolver="2"
+resolver = "2"
 
-members=[
-"crates/common",
-"crates/event",
-"crates/scheduler",
-"crates/aurora_core",
-"crates/memory",
-"crates/database",
-"crates/model",
-"crates/api",
-"apps/cli"
-]
+
+members = [
+
+    "crates/common",
+    "crates/event",
+    "crates/scheduler",
+    "crates/aurora_core",
+    "crates/memory",
+    "crates/database",
+    "crates/model",
+    "crates/api",
+    
+    "crates/agent",
+    "crates/agents/supervisor",
+
+    "apps/cli"
+
+, "crates/task",]
+
+
+[workspace.package]
+
+version = "0.1.0"
+
+edition = "2024"
+
+license = "MIT"
+
 
 
 [workspace.dependencies]
 
-tokio={
- version="1",
- features=["full"]
+
+tokio = {
+    version = "1",
+    features = ["full"]
 }
 
-serde={
- version="1",
- features=["derive"]
+
+serde = {
+    version = "1",
+    features = ["derive"]
 }
 
-serde_json="1"
 
-uuid={
- version="1",
- features=["v4"]
+serde_json = "1"
+
+
+uuid = {
+    version = "1",
+    features = ["v4"]
 }
 
-anyhow="1"
 
-thiserror="2"
+anyhow = "1"
 
-tracing="0.1"
 
-tracing-subscriber="0.3"
+thiserror = "2"
 
-axum="0.8"
 
-rusqlite={
- version="0.32",
- features=["bundled"]
+tracing = "0.1"
+
+
+tracing-subscriber = "0.3"
+
+
+axum = "0.8"
+
+
+rusqlite = {
+    version = "0.32",
+    features = ["bundled"]
 }
+
+
+async-trait = "0.1"

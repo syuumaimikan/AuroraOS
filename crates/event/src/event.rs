@@ -1,17 +1,17 @@
-#[derive(Debug,Clone)]
+#[derive(Debug, Clone)]
 
 pub enum Event {
+    Startup,
 
+    Shutdown,
 
-Startup,
+    TaskCreated { id: String },
 
+    TaskStarted { id: String },
 
-Shutdown,
+    TaskCompleted { id: String },
 
+    AgentStarted { name: String },
 
-TaskCreated,
-
-
-TaskFinished,
-
+    AgentFinished { name: String },
 }

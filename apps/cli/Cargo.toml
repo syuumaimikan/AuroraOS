@@ -9,8 +9,19 @@ edition="2024"
 
 [dependencies]
 
+aurora_core={
+path="../../crates/aurora_core"
+}
+
+task={
+    path="../../crates/task"
+}
+
+common={
+    path="../../crates/common"
+}
+
 tokio.workspace=true
 
-tracing-subscriber.workspace=true
 
-aurora_core={path="../../crates/aurora_core"}
+tracing-subscriber.workspace=true

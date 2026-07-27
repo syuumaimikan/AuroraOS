@@ -9,8 +9,28 @@ edition="2024"
 
 [dependencies]
 
-event={path="../event"}
+event={
+path="../event"
+}
 
-scheduler={path="../scheduler"}
+scheduler={
+path="../scheduler"
+}
+
+agent={
+path="../agent"
+}
+
+supervisor-agent={
+path="../agents/supervisor"
+}
+
+common={
+path="../common"
+}
+
+task={
+    path="../task"
+}
 
 tokio.workspace=true

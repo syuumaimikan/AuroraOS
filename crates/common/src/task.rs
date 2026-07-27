@@ -1,6 +1,19 @@
 use uuid::Uuid;
 
 #[derive(Debug, Clone)]
+
+pub enum TaskStatus {
+    Created,
+
+    Running,
+
+    Completed,
+
+    Failed,
+}
+
+#[derive(Debug, Clone)]
+
 pub struct Task {
     pub id: Uuid,
 
@@ -9,6 +22,8 @@ pub struct Task {
     pub description: String,
 
     pub priority: u8,
+
+    pub status: TaskStatus,
 }
 
 impl Task {
@@ -21,6 +36,8 @@ impl Task {
             description: description.into(),
 
             priority: 1,
+
+            status: TaskStatus::Created,
         }
     }
 }

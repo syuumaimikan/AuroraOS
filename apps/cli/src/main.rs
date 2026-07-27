@@ -1,3 +1,5 @@
+use common::task::Task;
+
 use aurora_core::engine::AuroraEngine;
 
 #[tokio::main]
@@ -5,16 +7,11 @@ use aurora_core::engine::AuroraEngine;
 async fn main() {
     tracing_subscriber::fmt::init();
 
-    println!(
-        "
-====================
- AuroraOS
- AI Research OS
-====================
-"
-    );
-
-    let engine = AuroraEngine::new();
+    let mut engine = AuroraEngine::new();
 
     engine.start().await;
+
+    let task = Task::new("Analyze Rust optimization", "Find memory improvement");
+
+    engine.tasks.submit(task).await;
 }
